@@ -1,8 +1,7 @@
 {
   "node_version": "20",
-  "dockerfile_lines": [],
   "graphs": {
     "agent": "./src/graph.ts:graph"
   },
-  "env": "../../.env"
+  "env": ".env"
 }

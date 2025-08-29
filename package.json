@@ -20,6 +20,10 @@
     "lint": "eslint src",
     "format": "prettier --write ."
   },
+  "dependencies": {
+    "@langchain/core": "^0.3.2",
+    "@langchain/langgraph": "^0.2.5"
+  },
   "devDependencies": {
     "@eslint/eslintrc": "^3.1.0",
     "@eslint/js": "^9.9.1",
